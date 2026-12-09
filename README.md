@@ -1,6 +1,7 @@
 # FB25915334 — macOS Pinyin candidate window morphs into clipped capsule/oval
 
 **Feedback report:** FB25915334 (filed via Feedback Assistant on 2026-12-09)
+**Open Radar:** https://openradar.appspot.com/FB25915334
 **Status:** Filed; not fixed in macOS 27.2.1 (26B131)
 
 The expanded candidate grid of the built-in Simplified Chinese Pinyin input method loses its rectangular shape when the Up and Down arrow keys are pressed at the same time. The window morphs into a capsule/oval (corner radius ≈ half of its height), clipping the candidates at all four corners. It flickers between rectangle and oval, and can collapse into a thin horizontal strip while the selection still moves.
